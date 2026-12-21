@@ -2,7 +2,7 @@
   "version": "1.20",
   "author": "Dave Goel",
   "created_utc": "2026-11-12T00:32:15.941925+00:00",
-  "scope": "The computation materials: every file outside lean/ and .github/; excludes this manifest.",
+  "scope": "All 362 files under wills-1981-conjecture/ plus .gitignore, LICENSE and README.md. The full release inventory is in SHA256SUMS.",
   "files": [
     {
       "file": ".gitignore",
@@ -16,8 +16,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 517,
-      "sha256": "598b6540fc71073d1889f50790eec5345c5d3259a67446626299f4c7bd6744cb"
+      "bytes": 4204,
+      "sha256": "53fe9e4528447eeb099a255db19a036b665ead825103f35e32d3a38a54005f41"
     },
     {
       "file": "wills-1981-conjecture/README.md",
